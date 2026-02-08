@@ -1,5 +1,8 @@
 package com.epam.campus;
 
-interface Vehicle{
-    public void drive();
+public interface Vehicle {
+    void start();
+    void move();
+    void stop();
+    String getFuelType();
 }
